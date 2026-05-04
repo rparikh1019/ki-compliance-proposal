@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance Calendar | Ki Compliance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="../index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="../index.html">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle active">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="../scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="../timeline.html">Timeline</a>
+            <a href="../budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <section class="hero hero-small">
+        <div class="hero-badge">Module 01</div>
+        <h1>Compliance <span>Calendar</span></h1>
+        <p>Never miss a deadline again. Track all federal, state, and local filing dates with intelligent reminders that keep you ahead of every obligation.</p>
+    </section>
+
+    <div class="module-nav">
+        <a href="calendar.html" class="active">Calendar</a>
+        <a href="nexus.html">Nexus</a>
+        <a href="tax.html">Tax</a>
+        <a href="filing.html">Filing</a>
+        <a href="monitor.html">Monitor</a>
+        <a href="approval.html">Approval</a>
+    </div>
+
+    <section>
+        <div class="section-label">The Problem</div>
+        <h2>Deadline Chaos is Expensive</h2>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div class="card card-gray">
+                <h4>50+ Different Schedules</h4>
+                <p>California is monthly by the 25th. Texas is quarterly by the 20th. Louisiana has separate dates for excise vs. sales tax. One missed deadline = penalties + interest + audit risk.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Spreadsheet Hell</h4>
+                <p>Today you're tracking deadlines in Excel or Google Sheets. Manual updates. No alerts. When someone's out sick, things fall through the cracks.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>License Renewals Sneak Up</h4>
+                <p>State licenses expire. Miss a renewal and you're technically operating illegally. Some states require 90+ days advance notice for renewal applications.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Federal + State + Local</h4>
+                <p>PACT Act reports are due monthly. FDA tobacco product listings need annual updates. City permits have their own schedules. It's not just state taxes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">The Solution</div>
+            <h2>One Dashboard. Every Deadline.</h2>
+
+            <div class="mockup-container" style="background: var(--white);">
+                <div class="mockup-window">
+                    <div class="mockup-header">
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                    </div>
+                    <div class="mockup-content" style="padding: 0;">
+                        <!-- Simulated Dashboard UI -->
+                        <div style="display: flex; border-bottom: 1px solid var(--gray-mid);">
+                            <div style="width: 250px; background: var(--charcoal); color: var(--white); padding: 24px;">
+                                <div style="font-weight: 700; margin-bottom: 24px;">Ki Compliance</div>
+                                <div style="font-size: 14px; padding: 12px 0; border-left: 3px solid var(--lime); padding-left: 12px; background: rgba(255,255,255,0.1);">Dashboard</div>
+                                <div style="font-size: 14px; padding: 12px 0; padding-left: 15px; opacity: 0.6;">Calendar</div>
+                                <div style="font-size: 14px; padding: 12px 0; padding-left: 15px; opacity: 0.6;">State Matrix</div>
+                                <div style="font-size: 14px; padding: 12px 0; padding-left: 15px; opacity: 0.6;">Filings</div>
+                                <div style="font-size: 14px; padding: 12px 0; padding-left: 15px; opacity: 0.6;">Settings</div>
+                            </div>
+                            <div style="flex: 1; padding: 24px;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                                    <h3 style="margin: 0;">Upcoming Deadlines</h3>
+                                    <div style="display: flex; gap: 8px;">
+                                        <span style="padding: 6px 12px; background: var(--lime); font-size: 12px; font-weight: 600;">7 Days</span>
+                                        <span style="padding: 6px 12px; background: var(--gray-light); font-size: 12px;">30 Days</span>
+                                        <span style="padding: 6px 12px; background: var(--gray-light); font-size: 12px;">90 Days</span>
+                                    </div>
+                                </div>
+
+                                <!-- Deadline Items -->
+                                <div style="border: 1px solid var(--gray-mid); margin-bottom: 12px;">
+                                    <div style="display: flex; align-items: center; padding: 16px; gap: 16px;">
+                                        <div style="width: 48px; height: 48px; background: #ff4444; color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700;">
+                                            <span style="font-size: 18px;">08</span>
+                                            <span style="font-size: 10px;">MAY</span>
+                                        </div>
+                                        <div style="flex: 1;">
+                                            <div style="font-weight: 600;">California Excise Tax Return</div>
+                                            <div style="font-size: 13px; color: var(--gray-text);">Form CDTFA-501-CT • April 2026 Period</div>
+                                        </div>
+                                        <div style="text-align: right;">
+                                            <div style="color: #ff4444; font-weight: 600; font-size: 14px;">4 days</div>
+                                            <div style="font-size: 12px; color: var(--gray-text);">Est. $12,450</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div style="border: 1px solid var(--gray-mid); margin-bottom: 12px;">
+                                    <div style="display: flex; align-items: center; padding: 16px; gap: 16px;">
+                                        <div style="width: 48px; height: 48px; background: #ff9900; color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700;">
+                                            <span style="font-size: 18px;">10</span>
+                                            <span style="font-size: 10px;">MAY</span>
+                                        </div>
+                                        <div style="flex: 1;">
+                                            <div style="font-weight: 600;">New York Excise Tax Return</div>
+                                            <div style="font-size: 13px; color: var(--gray-text);">Form MT-203 • April 2026 Period</div>
+                                        </div>
+                                        <div style="text-align: right;">
+                                            <div style="color: #ff9900; font-weight: 600; font-size: 14px;">6 days</div>
+                                            <div style="font-size: 12px; color: var(--gray-text);">Est. $8,920</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div style="border: 1px solid var(--gray-mid); margin-bottom: 12px;">
+                                    <div style="display: flex; align-items: center; padding: 16px; gap: 16px;">
+                                        <div style="width: 48px; height: 48px; background: var(--lime); color: var(--charcoal); display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700;">
+                                            <span style="font-size: 18px;">15</span>
+                                            <span style="font-size: 10px;">MAY</span>
+                                        </div>
+                                        <div style="flex: 1;">
+                                            <div style="font-weight: 600;">PACT Act Monthly Report</div>
+                                            <div style="font-size: 13px; color: var(--gray-text);">Federal • April 2026 Shipments</div>
+                                        </div>
+                                        <div style="text-align: right;">
+                                            <div style="color: var(--lime-dark); font-weight: 600; font-size: 14px;">11 days</div>
+                                            <div style="font-size: 12px; color: var(--gray-text);">Report only</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Features</div>
+        <h2>How It Works</h2>
+
+        <ul class="feature-list mt-48">
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Pre-Loaded Deadline Database</h4>
+                    <p>All 50 states + DC tobacco/nicotine excise tax deadlines pre-loaded. Monthly, quarterly, annual — we know the schedule for every jurisdiction. Updated within 48 hours of any official change.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>License Renewal Tracking</h4>
+                    <p>Upload your licenses once. We track expiration dates and alert you with enough lead time to file renewals. Includes bond expiration tracking for states that require them.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Federal Obligations</h4>
+                    <p>PACT Act monthly shipping reports. FDA tobacco product registration updates. TTB requirements if applicable. Federal compliance is just as important as state.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Smart Alerts</h4>
+                    <p>Configurable lead times: get notified 30, 60, or 90 days out — your choice per filing type. Escalation if items go unacknowledged. Email + Slack + in-app notifications.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Calendar Sync</h4>
+                    <p>Two-way sync with Google Calendar or Outlook. Your compliance deadlines show up alongside your regular meetings. Never double-book against a filing deadline.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Risk-Based Prioritization</h4>
+                    <p>Not all deadlines are equal. California (high volume, high penalties) gets priority over a state where you made 3 sales. Dashboard surfaces what matters most.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section class="section-dark section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Data Sources</div>
+            <h2>What We Track</h2>
+
+            <div class="card-grid mt-48">
+                <div class="card card-dark" style="border-left: 4px solid var(--lime);">
+                    <h4 style="color: var(--lime);">State Excise Tax</h4>
+                    <p>Monthly or quarterly returns for tobacco/nicotine products. Each state has different forms, rates, and deadlines.</p>
+                    <div style="margin-top: 16px; font-size: 13px; opacity: 0.6;">
+                        Examples: CA CDTFA-501-CT, NY MT-203, TX 69-107
+                    </div>
+                </div>
+                <div class="card card-dark" style="border-left: 4px solid var(--lime);">
+                    <h4 style="color: var(--lime);">License Renewals</h4>
+                    <p>Manufacturer, distributor, and retailer licenses. Bond renewals. Permit updates when business details change.</p>
+                    <div style="margin-top: 16px; font-size: 13px; opacity: 0.6;">
+                        Typical lead time: 60-90 days before expiration
+                    </div>
+                </div>
+                <div class="card card-dark" style="border-left: 4px solid var(--lime);">
+                    <h4 style="color: var(--lime);">Federal Requirements</h4>
+                    <p>PACT Act shipping reports (monthly). FDA PMTA status updates. TTB filings if importing or manufacturing.</p>
+                    <div style="margin-top: 16px; font-size: 13px; opacity: 0.6;">
+                        PACT due by 10th of following month
+                    </div>
+                </div>
+                <div class="card card-dark" style="border-left: 4px solid var(--lime);">
+                    <h4 style="color: var(--lime);">Sales Tax</h4>
+                    <p>Separate from excise tax. Many states have different schedules. We track both to avoid confusion.</p>
+                    <div style="margin-top: 16px; font-size: 13px; opacity: 0.6;">
+                        Often monthly for high-volume sellers
+                    </div>
+                </div>
+                <div class="card card-dark" style="border-left: 4px solid var(--lime);">
+                    <h4 style="color: var(--lime);">Local Permits</h4>
+                    <p>City and county permits where required. Major cities often have their own tobacco retailer licenses.</p>
+                    <div style="margin-top: 16px; font-size: 13px; opacity: 0.6;">
+                        Phase 2: Top 20 cities by tobacco revenue
+                    </div>
+                </div>
+                <div class="card card-dark" style="border-left: 4px solid var(--lime);">
+                    <h4 style="color: var(--lime);">Custom Deadlines</h4>
+                    <p>Add your own deadlines for internal reviews, board reports, or other compliance-adjacent tasks.</p>
+                    <div style="margin-top: 16px; font-size: 13px; opacity: 0.6;">
+                        Fully customizable alerts
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Technical Details</div>
+        <h2>How It's Built</h2>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div>
+                <h3>Deadline Database</h3>
+                <p class="mb-24">The compliance SME builds and maintains a structured database of all filing obligations. This includes:</p>
+                <ul style="list-style: none;">
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Filing type</strong> — Excise tax, sales tax, license renewal, report
+                    </li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Frequency</strong> — Monthly, quarterly, annual, one-time
+                    </li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Due date logic</strong> — "20th of following month" or "last day of month"
+                    </li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Holiday adjustment</strong> — Push to next business day if falls on weekend
+                    </li>
+                    <li style="padding: 8px 0;">
+                        <strong>Form reference</strong> — Official form number and filing portal URL
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3>Alert Engine</h3>
+                <p class="mb-24">A background job runs daily to check upcoming deadlines against configured alert windows:</p>
+                <div class="code-block">
+<span class="comment">// Pseudo-code for alert logic</span>
+<span class="keyword">for each</span> obligation <span class="keyword">in</span> active_obligations:
+  days_until_due = obligation.due_date - today
+
+  <span class="keyword">if</span> days_until_due <= alert_window:
+    <span class="keyword">if not</span> already_alerted(obligation):
+      send_notification(
+        type: determine_urgency(days_until_due),
+        channels: user.preferences
+      )
+
+<span class="comment">// Urgency levels</span>
+<span class="comment">// Red: <= 7 days</span>
+<span class="comment">// Orange: 8-14 days</span>
+<span class="comment">// Yellow: 15-30 days</span>
+<span class="comment">// Green: 31+ days</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Success Metrics</div>
+            <h2>How We Measure Success</h2>
+
+            <div class="card-grid card-grid-4 mt-48">
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">0</div>
+                    <p style="font-weight: 600;">Missed Deadlines</p>
+                    <p style="font-size: 13px;">The only acceptable number</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">48hr</div>
+                    <p style="font-weight: 600;">Database Updates</p>
+                    <p style="font-size: 13px;">Max time to reflect official changes</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">30+</div>
+                    <p style="font-weight: 600;">Days Notice</p>
+                    <p style="font-size: 13px;">Minimum lead time for all alerts</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">100%</div>
+                    <p style="font-weight: 600;">State Coverage</p>
+                    <p style="font-size: 13px;">All 50 states + DC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="text-center">
+        <h2>Next: Nexus Tracker</h2>
+        <p class="lead" style="margin: 0 auto 32px;">Know where you're obligated before the state tells you.</p>
+        <a href="nexus.html" class="btn btn-primary">View Nexus Tracker →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Prepared by Ravi Parikh | May 4, 2026 | Confidential</p>
+            <div class="footer-links">
+                <a href="../index.html">Overview</a>
+                <a href="../timeline.html">Timeline</a>
+                <a href="../budget.html">Budget</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

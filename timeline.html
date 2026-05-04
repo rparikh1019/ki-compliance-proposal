@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline | Ki Compliance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="index.html">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="modules/calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="modules/nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="modules/tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="modules/filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="modules/monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="modules/approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="timeline.html" class="active">Timeline</a>
+            <a href="budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <section class="hero hero-small">
+        <div class="hero-badge">Implementation Plan</div>
+        <h1>12-Month <span>Timeline</span></h1>
+        <p>From kickoff to full platform with a lean team of 2 developers + compliance SME. Value delivered at every milestone.</p>
+    </section>
+
+    <section>
+        <div class="section-label">Overview</div>
+        <h2>Why 12 Months?</h2>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div class="card card-gray">
+                <h4>Lean Team = Longer Timeline</h4>
+                <p>With 2 developers instead of 4, we get the same output over 12 months instead of 6. Tradeoff: lower burn rate, same end result, but Ki waits longer for full functionality.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Incremental Value</h4>
+                <p>We don't wait 12 months to deliver value. MVP (Calendar + Nexus) ships at Month 6. Ki starts using the platform immediately while we build the rest.</p>
+            </div>
+        </div>
+
+        <div class="card card-dark mt-48" style="padding: 32px;">
+            <h4 style="color: var(--lime); margin-bottom: 16px;">Timeline Visual</h4>
+            <div style="display: flex; gap: 0; font-size: 12px;">
+                <div style="flex: 2; background: rgba(147, 213, 10, 0.3); padding: 12px; text-align: center;">
+                    <strong>Discovery</strong><br>Mo 1-2
+                </div>
+                <div style="flex: 4; background: rgba(147, 213, 10, 0.5); padding: 12px; text-align: center;">
+                    <strong>MVP: Calendar + Nexus</strong><br>Mo 3-6
+                </div>
+                <div style="flex: 4; background: rgba(147, 213, 10, 0.7); padding: 12px; text-align: center;">
+                    <strong>Tax + Filing</strong><br>Mo 7-10
+                </div>
+                <div style="flex: 2; background: var(--lime); padding: 12px; text-align: center; color: var(--charcoal);">
+                    <strong>Full Platform</strong><br>Mo 11-12
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Phase 0</div>
+            <h2>Discovery & Foundation</h2>
+            <p class="lead">Months 1-2 | Before we write production code</p>
+
+            <div class="card-grid card-grid-2 mt-48">
+                <div>
+                    <h3>Objectives</h3>
+                    <ul style="margin-top: 16px; list-style: none;">
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid); display: flex; gap: 12px;">
+                            <span style="color: var(--lime); font-weight: 700;">1</span>
+                            <span>Engage compliance SME and begin knowledge transfer</span>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid); display: flex; gap: 12px;">
+                            <span style="color: var(--lime); font-weight: 700;">2</span>
+                            <span>Map all 50-state tobacco/nicotine tax rules</span>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid); display: flex; gap: 12px;">
+                            <span style="color: var(--lime); font-weight: 700;">3</span>
+                            <span>Set up technical infrastructure (AWS, CI/CD, auth)</span>
+                        </li>
+                        <li style="padding: 12px 0; display: flex; gap: 12px;">
+                            <span style="color: var(--lime); font-weight: 700;">4</span>
+                            <span>Sign Avalara contract and begin integration planning</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Deliverables</h3>
+                    <div class="card" style="margin-top: 16px;">
+                        <ul style="list-style: none; font-size: 14px;">
+                            <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">✓ Signed SME contract (20 hrs/week)</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">✓ State obligation matrix (all 50 states)</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">✓ Deadline database (populated)</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">✓ Technical architecture document</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid var(--gray-mid);">✓ Dev environment operational</li>
+                            <li style="padding: 8px 0;">✓ Avalara contract signed</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-dark mt-48" style="padding: 24px;">
+                <h4 style="color: var(--lime);">Critical Path: The SME</h4>
+                <p style="margin-top: 12px; color: rgba(255,255,255,0.8);">
+                    Everything depends on engaging the right compliance SME. Without them, we can't populate the deadline database, we can't map state rules, and the developers have nothing to build against.
+                    <strong style="color: var(--lime);">This hire is the gating item for the entire project.</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Phase 1</div>
+        <h2>MVP: Calendar + Nexus</h2>
+        <p class="lead">Months 3-6 | First value delivered to Ki</p>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div>
+                <h3>What Ships</h3>
+                <ul style="margin-top: 16px; list-style: none;">
+                    <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Compliance Calendar</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">All 50-state deadlines, smart alerts, email notifications</span>
+                    </li>
+                    <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Nexus Tracker</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">Shopify integration, threshold monitoring, state matrix</span>
+                    </li>
+                    <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>License Management</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">Permit inventory, renewal tracking, document storage</span>
+                    </li>
+                    <li style="padding: 12px 0;">
+                        <strong>User Management</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">Roles, permissions, SSO login</span>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3>Month-by-Month</h3>
+                <div class="timeline" style="margin-top: 16px;">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Month 3</h4>
+                        <p>Calendar backend, deadline database API, notification service</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Month 4</h4>
+                        <p>Calendar UI, Shopify OAuth, order ingestion pipeline</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Month 5</h4>
+                        <p>Nexus calculation engine, state matrix UI, alert system</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Month 6</h4>
+                        <p>Ki onboarding, UAT, bug fixes, production deployment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-lime-border mt-48" style="padding: 24px;">
+            <h4>Exit Criteria</h4>
+            <div style="display: flex; gap: 32px; margin-top: 16px; flex-wrap: wrap;">
+                <span>✓ Ki using calendar daily</span>
+                <span>✓ Zero missed deadlines in UAT</span>
+                <span>✓ Nexus alerts triggering correctly</span>
+                <span>✓ <5 critical bugs open</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Phase 2</div>
+            <h2>Tax Calculation + Filing Prep</h2>
+            <p class="lead">Months 7-10 | The core compliance workflow</p>
+
+            <div class="card-grid card-grid-2 mt-48">
+                <div>
+                    <h3>What Ships</h3>
+                    <ul style="margin-top: 16px; list-style: none;">
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                            <strong>Tax Calculator (Avalara Integration)</strong><br>
+                            <span style="color: var(--gray-text); font-size: 14px;">Real-time calculation, product mapping, reconciliation</span>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                            <strong>Filing Preparation</strong><br>
+                            <span style="color: var(--gray-text); font-size: 14px;">Data aggregation, draft returns, filing packets</span>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                            <strong>Approval Workflow</strong><br>
+                            <span style="color: var(--gray-text); font-size: 14px;">Review queue, approvals, audit trail</span>
+                        </li>
+                        <li style="padding: 12px 0;">
+                            <strong>State Form Templates (Top 15)</strong><br>
+                            <span style="color: var(--gray-text); font-size: 14px;">CA, NY, TX, FL, IL, PA, OH, GA, NC, NJ, VA, WA, MA, AZ, CO</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Month-by-Month</h3>
+                    <div class="timeline" style="margin-top: 16px;">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Month 7</h4>
+                            <p>Avalara API integration, product tax mapping, test transactions</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Month 8</h4>
+                            <p>Tax reconciliation dashboard, discrepancy reporting</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Month 9</h4>
+                            <p>Filing prep engine, draft return generation, approval workflow</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Month 10</h4>
+                            <p>State form templates, Ki files real returns in system</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-48" style="padding: 24px;">
+                <h4>Exit Criteria</h4>
+                <div style="display: flex; gap: 32px; margin-top: 16px; flex-wrap: wrap;">
+                    <span>✓ Tax calculations match manual within 0.5%</span>
+                    <span>✓ Ki uses system for real filings</span>
+                    <span>✓ Filing prep time reduced 50%+</span>
+                    <span>✓ Audit trail complete</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Phase 3</div>
+        <h2>Full Platform Launch</h2>
+        <p class="lead">Months 11-12 | AI monitor + customer expansion</p>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div>
+                <h3>What Ships</h3>
+                <ul style="margin-top: 16px; list-style: none;">
+                    <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Regulatory Monitor</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">AI-powered scanning, tiered alerts, impact assessment</span>
+                    </li>
+                    <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Remaining State Templates</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">Expand from 15 to all states where Ki operates</span>
+                    </li>
+                    <li style="padding: 12px 0; border-bottom: 1px solid var(--gray-mid);">
+                        <strong>Security Hardening</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">Pen test, security audit, production hardening</span>
+                    </li>
+                    <li style="padding: 12px 0;">
+                        <strong>Multi-Tenant Ready</strong><br>
+                        <span style="color: var(--gray-text); font-size: 14px;">Onboarding flow for additional customers</span>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3>Month-by-Month</h3>
+                <div class="timeline" style="margin-top: 16px;">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Month 11</h4>
+                        <p>Regulatory monitor infrastructure, Claude integration, alert system</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Month 12</h4>
+                        <p>Security audit, documentation, onboard 2-3 beta customers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-dark mt-48" style="padding: 24px;">
+            <h4 style="color: var(--lime);">End of Year 1</h4>
+            <div style="display: flex; gap: 48px; margin-top: 16px; flex-wrap: wrap; color: rgba(255,255,255,0.8);">
+                <div>
+                    <div style="font-size: 32px; font-weight: 800; color: var(--lime);">6</div>
+                    <div style="font-size: 14px;">Modules Live</div>
+                </div>
+                <div>
+                    <div style="font-size: 32px; font-weight: 800; color: var(--lime);">50</div>
+                    <div style="font-size: 14px;">States Covered</div>
+                </div>
+                <div>
+                    <div style="font-size: 32px; font-weight: 800; color: var(--lime);">3-5</div>
+                    <div style="font-size: 14px;">Customers</div>
+                </div>
+                <div>
+                    <div style="font-size: 32px; font-weight: 800; color: var(--lime);">$212K</div>
+                    <div style="font-size: 14px;">Total Investment</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-lime section-full text-center">
+        <div style="max-width: 600px; margin: 0 auto;">
+            <h2>See the Numbers</h2>
+            <p style="font-size: 18px; opacity: 0.8; margin-bottom: 32px;">Understand exactly where the $212K goes and why.</p>
+            <a href="budget.html" class="btn btn-primary">View Budget Breakdown →</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Prepared for Jasen Trautwein | May 2026</p>
+            <div class="footer-links">
+                <a href="index.html">Overview</a>
+                <a href="scope.html">Scope</a>
+                <a href="timeline.html">Timeline</a>
+                <a href="budget.html">Budget</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

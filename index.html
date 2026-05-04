@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ki Compliance Platform | Proposal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --charcoal: #121212;
+            --lime: #93D50A;
+            --white: #FFFFFF;
+            --gray: #666666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-snap-type: y mandatory;
+        }
+
+        body {
+            font-family: 'Work Sans', -apple-system, sans-serif;
+            background: var(--white);
+            color: var(--charcoal);
+            line-height: 1.5;
+        }
+
+        .step {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px 80px;
+            scroll-snap-align: start;
+            position: relative;
+        }
+
+        .step-dark {
+            background: var(--charcoal);
+            color: var(--white);
+        }
+
+        .step-lime {
+            background: var(--lime);
+            color: var(--charcoal);
+        }
+
+        .step-number {
+            position: absolute;
+            top: 40px;
+            left: 80px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.5;
+        }
+
+        .step-dark .step-number {
+            color: var(--lime);
+            opacity: 1;
+        }
+
+        .step-content {
+            max-width: 900px;
+        }
+
+        .step-centered {
+            text-align: center;
+            align-items: center;
+        }
+
+        .step-centered .step-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 64px;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 24px;
+        }
+
+        h1 span {
+            color: var(--lime);
+        }
+
+        h2 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -1px;
+            margin-bottom: 24px;
+        }
+
+        h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .lead {
+            font-size: 24px;
+            color: var(--gray);
+            max-width: 600px;
+        }
+
+        .step-dark .lead {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .stats {
+            display: flex;
+            gap: 60px;
+            margin-top: 60px;
+        }
+
+        .stat-value {
+            font-size: 56px;
+            font-weight: 800;
+            color: var(--lime);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: rgba(255,255,255,0.6);
+            margin-top: 8px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .card {
+            padding: 32px;
+            background: rgba(255,255,255,0.05);
+        }
+
+        .card-bordered {
+            border-left: 4px solid var(--lime);
+            background: rgba(255,255,255,0.03);
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 15px;
+            opacity: 0.8;
+        }
+
+        .card-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--lime);
+            opacity: 0.4;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+
+        .module-card {
+            padding: 32px;
+            background: var(--charcoal);
+            color: var(--white);
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        .module-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .module-card h3 {
+            color: var(--white);
+        }
+
+        .module-card p {
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            font-family: inherit;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            margin-top: 32px;
+        }
+
+        .btn-lime {
+            background: var(--lime);
+            color: var(--charcoal);
+        }
+
+        .btn-dark {
+            background: var(--charcoal);
+            color: var(--white);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--charcoal);
+            color: var(--charcoal);
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            opacity: 0.5;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(8px); }
+        }
+
+        .scroll-hint svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .progress {
+            position: fixed;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 100;
+        }
+
+        .progress-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--gray);
+            opacity: 0.3;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .progress-dot.active {
+            background: var(--lime);
+            opacity: 1;
+        }
+
+        .progress-dot:hover {
+            opacity: 0.8;
+        }
+
+        .budget-total {
+            font-size: 120px;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .budget-total span {
+            font-size: 60px;
+        }
+
+        .budget-bar {
+            display: flex;
+            height: 48px;
+            margin-top: 48px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .budget-segment {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .timeline-row {
+            display: flex;
+            gap: 0;
+            margin-top: 48px;
+        }
+
+        .timeline-phase {
+            flex: 1;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .timeline-phase h3 {
+            margin-bottom: 8px;
+        }
+
+        .timeline-phase p {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .phase-box {
+            background: rgba(255,255,255,0.05);
+            padding: 32px;
+            margin-top: 32px;
+        }
+
+        .phase-box h3 {
+            color: var(--lime);
+        }
+
+        .footer-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--charcoal);
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+
+        .footer-nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .footer-nav a:hover {
+            opacity: 1;
+        }
+
+        .footer-nav-center {
+            display: flex;
+            gap: 32px;
+        }
+
+        @media (max-width: 900px) {
+            .step {
+                padding: 40px 24px;
+            }
+
+            .step-number {
+                left: 24px;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            h2 {
+                font-size: 32px;
+            }
+
+            .lead {
+                font-size: 18px;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .grid-2, .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .progress {
+                display: none;
+            }
+
+            .budget-total {
+                font-size: 72px;
+            }
+
+            .timeline-row {
+                flex-direction: column;
+            }
+        }
+        /* Top Navigation */
+        .top-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--charcoal);
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 60px;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .top-nav-logo {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .top-nav-logo span {
+            color: var(--lime);
+        }
+
+        .top-nav-links {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .top-nav-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+
+        .top-nav-links a:hover {
+            color: var(--white);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .top-nav-links a.active {
+            color: var(--lime);
+        }
+
+        /* Dropdown */
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-toggle {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .dropdown-toggle::after {
+            content: '';
+            border: 4px solid transparent;
+            border-top-color: currentColor;
+            margin-top: 2px;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--charcoal);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 8px 0;
+            min-width: 220px;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s;
+            margin-top: 8px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .dropdown-menu a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 20px;
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .dropdown-menu a:hover {
+            background: rgba(147, 213, 10, 0.1);
+            color: var(--lime);
+        }
+
+        .dropdown-menu .module-num {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--lime);
+            opacity: 0.6;
+            width: 20px;
+        }
+
+        .dropdown-divider {
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+            margin: 8px 0;
+        }
+
+        .dropdown-header {
+            padding: 8px 20px;
+            font-size: 11px;
+            font-weight: 600;
+            color: rgba(255,255,255,0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="top-nav">
+        <a href="index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="index.html" class="active">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="modules/calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="modules/nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="modules/tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="modules/filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="modules/monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="modules/approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="timeline.html">Timeline</a>
+            <a href="budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <div class="progress">
+        <div class="progress-dot active" data-step="0"></div>
+        <div class="progress-dot" data-step="1"></div>
+        <div class="progress-dot" data-step="2"></div>
+        <div class="progress-dot" data-step="3"></div>
+        <div class="progress-dot" data-step="4"></div>
+        <div class="progress-dot" data-step="5"></div>
+        <div class="progress-dot" data-step="6"></div>
+    </div>
+
+    <!-- Step 1: Title -->
+    <section class="step step-dark step-centered">
+        <div class="step-content">
+            <h1>Ki <span>Compliance</span><br>Platform</h1>
+            <p class="lead">Internal tool to automate multi-state tax compliance, regulatory monitoring, and filing preparation.</p>
+
+            <div class="stats">
+                <div>
+                    <div class="stat-value">$120K</div>
+                    <div class="stat-label">Total Build Cost</div>
+                </div>
+                <div>
+                    <div class="stat-value">12mo</div>
+                    <div class="stat-label">Timeline</div>
+                </div>
+                <div>
+                    <div class="stat-value">50</div>
+                    <div class="stat-label">States</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Step 2: The Problem -->
+    <section class="step">
+        <div class="step-number">Step 1</div>
+        <div class="step-content">
+            <h2>The Problem</h2>
+            <p class="lead">Nicotine compliance is manual, expensive, and error-prone.</p>
+
+            <div class="grid-2">
+                <div class="card card-bordered">
+                    <h3>50+ Tax Regimes</h3>
+                    <p>Every state has different rules. 23 states changed nicotine pouch taxes in 2025-2026 alone.</p>
+                </div>
+                <div class="card card-bordered">
+                    <h3>Manual Chaos</h3>
+                    <p>Hours in Excel reconciling Shopify with 3PL reports, tracking deadlines across jurisdictions.</p>
+                </div>
+                <div class="card card-bordered">
+                    <h3>Surprise Regulations</h3>
+                    <p>New laws pass with little notice. You find out from your auditor, not before.</p>
+                </div>
+                <div class="card card-bordered">
+                    <h3>Expensive CPAs</h3>
+                    <p>$300-500/hour for work that could be automated.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 3: The Solution -->
+    <section class="step step-dark">
+        <div class="step-number">Step 2</div>
+        <div class="step-content">
+            <h2>The Solution</h2>
+            <p class="lead">Six modules covering the full compliance workflow.</p>
+
+            <div class="grid-3">
+                <a href="modules/calendar.html" class="module-card">
+                    <div class="card-number">01</div>
+                    <h3>Compliance Calendar</h3>
+                    <p>Never miss a deadline</p>
+                </a>
+                <a href="modules/nexus.html" class="module-card">
+                    <div class="card-number">02</div>
+                    <h3>Nexus Tracker</h3>
+                    <p>Know where you're obligated</p>
+                </a>
+                <a href="modules/tax.html" class="module-card">
+                    <div class="card-number">03</div>
+                    <h3>Tax Calculator</h3>
+                    <p>Get the math right</p>
+                </a>
+                <a href="modules/filing.html" class="module-card">
+                    <div class="card-number">04</div>
+                    <h3>Filing Prep</h3>
+                    <p>Draft returns in minutes</p>
+                </a>
+                <a href="modules/monitor.html" class="module-card">
+                    <div class="card-number">05</div>
+                    <h3>Regulatory Monitor</h3>
+                    <p>AI-powered alerts</p>
+                </a>
+                <a href="modules/approval.html" class="module-card">
+                    <div class="card-number">06</div>
+                    <h3>Approval Workflow</h3>
+                    <p>Human sign-off always</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 4: Budget -->
+    <section class="step step-centered">
+        <div class="step-number">Step 3</div>
+        <div class="step-content">
+            <h2>Budget</h2>
+
+            <div class="budget-total" style="margin-top: 24px;">$120<span>K</span></div>
+
+            <div class="budget-bar">
+                <div class="budget-segment" style="width: 50%; background: var(--lime);">Devs $60K</div>
+                <div class="budget-segment" style="width: 25%; background: #7ab508; color: white;">Tax Expert $30K</div>
+                <div class="budget-segment" style="width: 25%; background: #5a8a06; color: white;">Infra $30K</div>
+            </div>
+
+            <div style="margin-top: 48px; text-align: left; max-width: 500px;">
+                <p style="margin-bottom: 16px;"><strong>Devs:</strong> 2 developers × $30K/year</p>
+                <p style="margin-bottom: 16px;"><strong>Tax Expert:</strong> Hire from Deloitte/Avalara India office — someone who already knows US tobacco tax</p>
+                <p><strong>Infra:</strong> AWS, Claude AI, monitoring tools — no Avalara dependency</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 5: Timeline -->
+    <section class="step step-dark">
+        <div class="step-number">Step 4</div>
+        <div class="step-content" style="max-width: 1000px;">
+            <h2>Timeline</h2>
+            <p class="lead">12 months with a lean team.</p>
+
+            <div class="timeline-row">
+                <div class="timeline-phase" style="background: rgba(147, 213, 10, 0.2);">
+                    <h3>Discovery</h3>
+                    <p>Mo 1-2</p>
+                </div>
+                <div class="timeline-phase" style="background: rgba(147, 213, 10, 0.4);">
+                    <h3>MVP</h3>
+                    <p>Mo 3-6</p>
+                </div>
+                <div class="timeline-phase" style="background: rgba(147, 213, 10, 0.6);">
+                    <h3>Tax + Filing</h3>
+                    <p>Mo 7-10</p>
+                </div>
+                <div class="timeline-phase" style="background: var(--lime); color: var(--charcoal);">
+                    <h3>Complete</h3>
+                    <p>Mo 11-12</p>
+                </div>
+            </div>
+
+            <a href="timeline.html" class="btn btn-lime">View Details</a>
+        </div>
+    </section>
+
+    <!-- Step 6: Two Phases -->
+    <section class="step">
+        <div class="step-number">Step 5</div>
+        <div class="step-content">
+            <h2>Two Phases</h2>
+            <p class="lead">Build for Ki now. Productize later.</p>
+
+            <div class="grid-2">
+                <div class="card" style="background: var(--charcoal); color: var(--white); padding: 40px;">
+                    <h3 style="color: var(--lime);">Phase 1: Now</h3>
+                    <p style="font-size: 32px; font-weight: 800; margin: 16px 0;">$120K</p>
+                    <ul style="margin-top: 16px; font-size: 15px; opacity: 0.8;">
+                        <li style="padding: 8px 0;">Build for Ki's needs</li>
+                        <li style="padding: 8px 0;">Ki owns everything</li>
+                        <li style="padding: 8px 0;">Flexible architecture</li>
+                        <li style="padding: 8px 0;">12 month timeline</li>
+                    </ul>
+                </div>
+                <div class="card" style="background: var(--charcoal); color: var(--white); padding: 40px; opacity: 0.6;">
+                    <h3 style="color: var(--lime);">Phase 2: Later</h3>
+                    <p style="font-size: 32px; font-weight: 800; margin: 16px 0;">$30-50K</p>
+                    <ul style="margin-top: 16px; font-size: 15px; opacity: 0.8;">
+                        <li style="padding: 8px 0;">Multi-tenant support</li>
+                        <li style="padding: 8px 0;">Onboarding for new customers</li>
+                        <li style="padding: 8px 0;">Legal (ToS, privacy)</li>
+                        <li style="padding: 8px 0;">Sell to other tobacco companies</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 7: CTA -->
+    <section class="step step-lime step-centered">
+        <div class="step-content">
+            <h2>Let's Build It</h2>
+            <p style="font-size: 20px; opacity: 0.8; max-width: 400px; margin-top: 16px;">
+                $120K. 12 months. Ki owns the IP.
+            </p>
+
+            <a href="mailto:ravi@example.com?subject=Ki%20Compliance%20Platform" class="btn btn-dark">Get Started</a>
+        </div>
+
+        <p style="position: absolute; bottom: 40px; font-size: 14px; opacity: 0.6;">
+            Prepared for Jasen Trautwein | May 2026
+        </p>
+    </section>
+
+    <nav class="footer-nav">
+        <a href="index.html" style="font-weight: 700; color: var(--lime);">Ki Compliance</a>
+        <div class="footer-nav-center">
+            <a href="scope.html">Full Scope</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="budget.html">Budget</a>
+        </div>
+        <a href="mailto:ravi@example.com">Contact</a>
+    </nav>
+
+    <script>
+        const steps = document.querySelectorAll('.step');
+        const dots = document.querySelectorAll('.progress-dot');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const index = Array.from(steps).indexOf(entry.target);
+                    dots.forEach((dot, i) => {
+                        dot.classList.toggle('active', i === index);
+                    });
+                }
+            });
+        }, { threshold: 0.5 });
+
+        steps.forEach(step => observer.observe(step));
+
+        dots.forEach((dot, i) => {
+            dot.addEventListener('click', () => {
+                steps[i].scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>

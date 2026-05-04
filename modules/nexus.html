@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Tracker | Ki Compliance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="../index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="../index.html">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle active">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="../scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="../timeline.html">Timeline</a>
+            <a href="../budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <section class="hero hero-small">
+        <div class="hero-badge">Module 02</div>
+        <h1>Nexus <span>Tracker</span></h1>
+        <p>Know where you're obligated before the state tells you. Automatic monitoring of sales thresholds and physical presence triggers across all 50 states.</p>
+    </section>
+
+    <div class="module-nav">
+        <a href="calendar.html">Calendar</a>
+        <a href="nexus.html" class="active">Nexus</a>
+        <a href="tax.html">Tax</a>
+        <a href="filing.html">Filing</a>
+        <a href="monitor.html">Monitor</a>
+        <a href="approval.html">Approval</a>
+    </div>
+
+    <section>
+        <div class="section-label">The Problem</div>
+        <h2>Nexus Surprises are Expensive</h2>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div class="card card-gray">
+                <h4>You Don't Know What You Don't Know</h4>
+                <p>Selling into a new state? Storing inventory at a 3PL? Attending a trade show? Each of these can trigger tax obligations — often retroactively.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Thresholds Vary Wildly</h4>
+                <p>California's economic nexus is $500K. Alabama's is $250K. Some states count transactions, not just revenue. Others only look at physical presence.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>The State Finds You Eventually</h4>
+                <p>When a state decides to audit your Shopify sales data, they find years of uncollected tax. Back taxes + penalties + interest = existential threat.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Tobacco is Special</h4>
+                <p>Normal nexus rules apply, but tobacco also has special licensing requirements. Selling one pouch without a license can trigger state enforcement.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">The Solution</div>
+            <h2>Real-Time State Obligation Matrix</h2>
+
+            <div class="mockup-container" style="background: var(--white);">
+                <div class="mockup-window">
+                    <div class="mockup-header">
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                    </div>
+                    <div class="mockup-content" style="padding: 24px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                            <h3 style="margin: 0;">State Obligation Matrix</h3>
+                            <div style="font-size: 13px; color: var(--gray-text);">Data as of May 4, 2026</div>
+                        </div>
+
+                        <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
+                            <thead>
+                                <tr style="background: var(--gray-light);">
+                                    <th style="padding: 12px; text-align: left; font-weight: 600;">State</th>
+                                    <th style="padding: 12px; text-align: left; font-weight: 600;">YTD Sales</th>
+                                    <th style="padding: 12px; text-align: left; font-weight: 600;">Threshold</th>
+                                    <th style="padding: 12px; text-align: left; font-weight: 600;">% of Threshold</th>
+                                    <th style="padding: 12px; text-align: left; font-weight: 600;">License</th>
+                                    <th style="padding: 12px; text-align: left; font-weight: 600;">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-bottom: 1px solid var(--gray-mid);">
+                                    <td style="padding: 12px;"><strong>California</strong></td>
+                                    <td style="padding: 12px;">$842,500</td>
+                                    <td style="padding: 12px;">$500,000</td>
+                                    <td style="padding: 12px;">
+                                        <div style="background: var(--gray-mid); height: 8px; width: 100px;">
+                                            <div style="background: var(--lime); height: 100%; width: 100%;"></div>
+                                        </div>
+                                        <span style="font-size: 12px;">168%</span>
+                                    </td>
+                                    <td style="padding: 12px;"><span style="color: var(--lime);">Active</span></td>
+                                    <td style="padding: 12px;"><span style="background: var(--lime); padding: 4px 8px; font-size: 11px; font-weight: 600;">COMPLIANT</span></td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--gray-mid);">
+                                    <td style="padding: 12px;"><strong>New York</strong></td>
+                                    <td style="padding: 12px;">$523,000</td>
+                                    <td style="padding: 12px;">$500,000</td>
+                                    <td style="padding: 12px;">
+                                        <div style="background: var(--gray-mid); height: 8px; width: 100px;">
+                                            <div style="background: var(--lime); height: 100%; width: 100%;"></div>
+                                        </div>
+                                        <span style="font-size: 12px;">104%</span>
+                                    </td>
+                                    <td style="padding: 12px;"><span style="color: var(--lime);">Active</span></td>
+                                    <td style="padding: 12px;"><span style="background: var(--lime); padding: 4px 8px; font-size: 11px; font-weight: 600;">COMPLIANT</span></td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--gray-mid); background: rgba(255, 153, 0, 0.1);">
+                                    <td style="padding: 12px;"><strong>Texas</strong></td>
+                                    <td style="padding: 12px;">$412,000</td>
+                                    <td style="padding: 12px;">$500,000</td>
+                                    <td style="padding: 12px;">
+                                        <div style="background: var(--gray-mid); height: 8px; width: 100px;">
+                                            <div style="background: #ff9900; height: 100%; width: 82%;"></div>
+                                        </div>
+                                        <span style="font-size: 12px; color: #ff9900; font-weight: 600;">82%</span>
+                                    </td>
+                                    <td style="padding: 12px;"><span style="color: #ff9900;">Pending</span></td>
+                                    <td style="padding: 12px;"><span style="background: #ff9900; color: white; padding: 4px 8px; font-size: 11px; font-weight: 600;">ACTION NEEDED</span></td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--gray-mid);">
+                                    <td style="padding: 12px;"><strong>Florida</strong></td>
+                                    <td style="padding: 12px;">$198,500</td>
+                                    <td style="padding: 12px;">$100,000</td>
+                                    <td style="padding: 12px;">
+                                        <div style="background: var(--gray-mid); height: 8px; width: 100px;">
+                                            <div style="background: var(--lime); height: 100%; width: 100%;"></div>
+                                        </div>
+                                        <span style="font-size: 12px;">198%</span>
+                                    </td>
+                                    <td style="padding: 12px;"><span style="color: var(--lime);">Active</span></td>
+                                    <td style="padding: 12px;"><span style="background: var(--lime); padding: 4px 8px; font-size: 11px; font-weight: 600;">COMPLIANT</span></td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--gray-mid);">
+                                    <td style="padding: 12px;"><strong>Illinois</strong></td>
+                                    <td style="padding: 12px;">$87,200</td>
+                                    <td style="padding: 12px;">$100,000</td>
+                                    <td style="padding: 12px;">
+                                        <div style="background: var(--gray-mid); height: 8px; width: 100px;">
+                                            <div style="background: var(--gray-text); height: 100%; width: 87%;"></div>
+                                        </div>
+                                        <span style="font-size: 12px;">87%</span>
+                                    </td>
+                                    <td style="padding: 12px;"><span style="color: var(--gray-text);">Not required yet</span></td>
+                                    <td style="padding: 12px;"><span style="background: var(--gray-light); padding: 4px 8px; font-size: 11px; font-weight: 600;">MONITORING</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Features</div>
+        <h2>How It Works</h2>
+
+        <ul class="feature-list mt-48">
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Shopify Integration</h4>
+                    <p>Connect your Shopify store once. We automatically ingest order data, track sales by state, and calculate your position against each threshold. Real-time sync via webhooks + daily reconciliation.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Economic Nexus Thresholds</h4>
+                    <p>We maintain the current economic nexus threshold for every state. When your sales approach 80% of a threshold, you get an alert. When you cross, we tell you what to do.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Physical Presence Tracking</h4>
+                    <p>Inventory at a 3PL creates nexus. Employees in a state create nexus. Trade shows can too. Log your physical presence and we factor it into obligation status.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>License Inventory</h4>
+                    <p>Track which states you're licensed in: manufacturer, distributor, retailer. Upload license documents. See at a glance: registered, needs registration, not applicable.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Proactive Alerts</h4>
+                    <p>Don't wait until you've crossed a threshold. Get alerts at 70%, 80%, 90% — enough time to register proactively and avoid back-tax exposure.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Registration Guidance</h4>
+                    <p>When you need to register in a new state, we provide a checklist: required forms, estimated timeline, typical fees, and links to official portals.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section class="section-dark section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Data Flow</div>
+            <h2>Where the Data Comes From</h2>
+
+            <div class="workflow mt-48" style="background: transparent;">
+                <div class="workflow-step">
+                    <div class="workflow-icon" style="background: var(--lime); color: var(--charcoal);">1</div>
+                    <h4 style="color: var(--white);">Shopify</h4>
+                    <p style="color: rgba(255,255,255,0.6);">Orders, customers, shipping addresses</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon" style="background: var(--lime); color: var(--charcoal);">2</div>
+                    <h4 style="color: var(--white);">3PL Data</h4>
+                    <p style="color: rgba(255,255,255,0.6);">Inventory locations, fulfillment centers</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon" style="background: var(--lime); color: var(--charcoal);">3</div>
+                    <h4 style="color: var(--white);">Manual Input</h4>
+                    <p style="color: rgba(255,255,255,0.6);">Employees, trade shows, events</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon" style="background: var(--lime); color: var(--charcoal);">4</div>
+                    <h4 style="color: var(--white);">Nexus Engine</h4>
+                    <p style="color: rgba(255,255,255,0.6);">Calculates obligations per state</p>
+                </div>
+            </div>
+
+            <div class="card-grid card-grid-2 mt-48">
+                <div class="card" style="background: rgba(255,255,255,0.05);">
+                    <h4 style="color: var(--lime);">Automatic Data (Shopify)</h4>
+                    <ul style="list-style: none; margin-top: 16px;">
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);">Order date and amount</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);">Customer shipping state</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);">Products purchased (for classification)</li>
+                        <li style="padding: 8px 0; color: rgba(255,255,255,0.8);">Refunds and adjustments</li>
+                    </ul>
+                </div>
+                <div class="card" style="background: rgba(255,255,255,0.05);">
+                    <h4 style="color: var(--lime);">Manual Data (You Provide)</h4>
+                    <ul style="list-style: none; margin-top: 16px;">
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);">3PL warehouse locations</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);">Employee home states</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);">Trade shows and sampling events</li>
+                        <li style="padding: 8px 0; color: rgba(255,255,255,0.8);">Existing license details</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">State Status Logic</div>
+        <h2>Four Obligation Statuses</h2>
+
+        <div class="card-grid card-grid-4 mt-48">
+            <div class="card" style="border-top: 4px solid var(--lime);">
+                <h4 style="color: var(--lime);">Compliant</h4>
+                <p>You've crossed the threshold AND you're properly registered and licensed. Filings are happening on schedule.</p>
+            </div>
+            <div class="card" style="border-top: 4px solid #ff9900;">
+                <h4 style="color: #ff9900;">Action Needed</h4>
+                <p>You've crossed or are about to cross a threshold, but registration is incomplete. Requires immediate attention.</p>
+            </div>
+            <div class="card" style="border-top: 4px solid var(--gray-text);">
+                <h4 style="color: var(--gray-text);">Monitoring</h4>
+                <p>You're selling into this state but below threshold. We're watching. Alert triggers at 80%.</p>
+            </div>
+            <div class="card" style="border-top: 4px solid var(--gray-mid);">
+                <h4 style="color: var(--gray-mid);">Not Applicable</h4>
+                <p>No sales, no physical presence, no obligation. State is grayed out in the matrix.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Success Metrics</div>
+            <h2>How We Measure Success</h2>
+
+            <div class="card-grid card-grid-4 mt-48">
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">30+</div>
+                    <p style="font-weight: 600;">Days Warning</p>
+                    <p style="font-size: 13px;">Before crossing any threshold</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">0</div>
+                    <p style="font-weight: 600;">Surprise Audits</p>
+                    <p style="font-size: 13px;">From unregistered states</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">24hr</div>
+                    <p style="font-weight: 600;">Data Freshness</p>
+                    <p style="font-size: 13px;">Sales data synced daily minimum</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">100%</div>
+                    <p style="font-weight: 600;">Visibility</p>
+                    <p style="font-size: 13px;">Every state, every obligation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="text-center">
+        <h2>Next: Tax Calculator</h2>
+        <p class="lead" style="margin: 0 auto 32px;">Get the math right on every transaction with Avalara-powered tax calculation.</p>
+        <a href="tax.html" class="btn btn-primary">View Tax Calculator →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Prepared by Ravi Parikh | May 4, 2026 | Confidential</p>
+            <div class="footer-links">
+                <a href="../index.html">Overview</a>
+                <a href="../timeline.html">Timeline</a>
+                <a href="../budget.html">Budget</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

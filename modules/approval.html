@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Approval Workflow | Ki Compliance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="../index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="../index.html">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle active">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="../scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="../timeline.html">Timeline</a>
+            <a href="../budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <section class="hero hero-small">
+        <div class="hero-badge">Module 06</div>
+        <h1>Approval <span>Workflow</span></h1>
+        <p>Human sign-off on every filing. No automated submissions. Full audit trail that proves you reviewed everything before it went out the door.</p>
+    </section>
+
+    <div class="module-nav">
+        <a href="calendar.html">Calendar</a>
+        <a href="nexus.html">Nexus</a>
+        <a href="tax.html">Tax</a>
+        <a href="filing.html">Filing</a>
+        <a href="monitor.html">Monitor</a>
+        <a href="approval.html" class="active">Approval</a>
+    </div>
+
+    <section>
+        <div class="section-label">Core Principle</div>
+        <h2>Humans Own the Filing</h2>
+
+        <div class="card card-dark mt-48" style="padding: 48px; text-align: center;">
+            <h3 style="color: var(--lime); font-size: 32px; margin-bottom: 24px;">No Autonomous Filing. Ever.</h3>
+            <p style="font-size: 18px; max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.8);">
+                This platform prepares filings. It does not submit them. A human reviews and approves every return before it goes to the state. This is non-negotiable — it's how you maintain legal accountability and catch errors before they become audit findings.
+            </p>
+        </div>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div class="card card-gray">
+                <h4>Why Human Approval Matters</h4>
+                <p>Tax filings are legal documents. Errors can result in penalties, interest, and criminal liability in extreme cases. No software should have the authority to file on your behalf without review.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>What About Speed?</h4>
+                <p>The goal isn't to eliminate human involvement — it's to make that involvement efficient. Review a filing packet in 20 minutes instead of spending hours preparing it manually.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Workflow</div>
+            <h2>Filing Lifecycle</h2>
+
+            <div class="workflow mt-48">
+                <div class="workflow-step">
+                    <div class="workflow-icon">1</div>
+                    <h4>Draft</h4>
+                    <p>System generates filing packet from data</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon">2</div>
+                    <h4>In Review</h4>
+                    <p>Assigned to reviewer for examination</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon">3</div>
+                    <h4>Approved</h4>
+                    <p>Reviewer signs off, ready to file</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon">4</div>
+                    <h4>Filed</h4>
+                    <p>Human submits to state (manual)</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon">5</div>
+                    <h4>Confirmed</h4>
+                    <p>Receipt uploaded, filing complete</p>
+                </div>
+            </div>
+
+            <div class="card mt-48">
+                <h4>What Happens at Each Stage</h4>
+                <table class="data-table" style="margin-top: 16px;">
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>Who Acts</th>
+                            <th>What Happens</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Draft</strong></td>
+                            <td>System</td>
+                            <td>Filing packet generated automatically when period closes</td>
+                        </tr>
+                        <tr>
+                            <td><strong>In Review</strong></td>
+                            <td>Compliance Officer</td>
+                            <td>Examines numbers, checks reconciliation, reviews supporting docs</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Approved</strong></td>
+                            <td>Compliance Officer / CPA</td>
+                            <td>Digital signature captured, ready for submission</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Filed</strong></td>
+                            <td>Compliance Officer</td>
+                            <td>Manually submits to state portal, marks as filed in system</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Confirmed</strong></td>
+                            <td>Compliance Officer</td>
+                            <td>Uploads state confirmation/receipt, records payment info</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Features</div>
+        <h2>How It Works</h2>
+
+        <ul class="feature-list mt-48">
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Role-Based Access</h4>
+                    <p><strong>Admin:</strong> Full access, can configure settings. <strong>Compliance:</strong> Can prepare and approve filings. <strong>Finance:</strong> Can view and approve, limited edit. <strong>External:</strong> Read-only access for CPAs and attorneys.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Reviewer Assignment</h4>
+                    <p>Assign filings to specific team members. Set default reviewers by state or filing type. Get notified when items are waiting for your review.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Comment & Annotation</h4>
+                    <p>Leave comments on specific line items. Flag questions for the preparer. Annotate the PDF directly. All comments are preserved in the audit trail.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Reject with Reason</h4>
+                    <p>Can't approve? Reject and send back with explanation. "Need to verify the $2,450 adjustment — please provide invoice." The preparer sees exactly what's needed.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Version History</h4>
+                    <p>Every change creates a new version. Compare versions side-by-side. Know exactly what changed between V1 and V2. Rollback if needed.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Complete Audit Trail</h4>
+                    <p>Every action is logged: who, when, what. "Jane Smith approved California Q1 2026 Excise Tax Return (V2) on May 8, 2026 at 2:34 PM EST." Tamper-proof, exportable.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section class="section-dark section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">User Roles</div>
+            <h2>Who Can Do What</h2>
+
+            <table class="data-table mt-48" style="background: rgba(255,255,255,0.02);">
+                <thead>
+                    <tr>
+                        <th>Permission</th>
+                        <th>Admin</th>
+                        <th>Compliance</th>
+                        <th>Finance</th>
+                        <th>External (CPA)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>View filings</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                    </tr>
+                    <tr>
+                        <td>Edit drafts</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="cross">No</td>
+                        <td class="cross">No</td>
+                    </tr>
+                    <tr>
+                        <td>Approve filings</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes*</td>
+                    </tr>
+                    <tr>
+                        <td>Add comments</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                    </tr>
+                    <tr>
+                        <td>Manage users</td>
+                        <td class="check">Yes</td>
+                        <td class="cross">No</td>
+                        <td class="cross">No</td>
+                        <td class="cross">No</td>
+                    </tr>
+                    <tr>
+                        <td>Configure integrations</td>
+                        <td class="check">Yes</td>
+                        <td class="cross">No</td>
+                        <td class="cross">No</td>
+                        <td class="cross">No</td>
+                    </tr>
+                    <tr>
+                        <td>View audit logs</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="check">Yes</td>
+                        <td class="cross">No</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 16px; font-size: 13px; color: rgba(255,255,255,0.5);">*External approval can be configured as required, optional, or disabled per client.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Audit Trail</div>
+        <h2>What Gets Logged</h2>
+
+        <div class="card card-gray mt-48" style="font-family: 'SF Mono', monospace; font-size: 13px; padding: 24px;">
+            <div style="margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--gray-mid);">
+                <span style="color: var(--gray-text);">2026-05-08 14:34:22 EST</span><br>
+                <strong>Jane Smith</strong> approved <strong>California Q1 2026 Excise Tax Return</strong> (V2)<br>
+                <span style="color: var(--gray-text);">IP: 192.168.1.42 | Session: abc123</span>
+            </div>
+            <div style="margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--gray-mid);">
+                <span style="color: var(--gray-text);">2026-05-08 11:20:15 EST</span><br>
+                <strong>Mike Chen</strong> edited <strong>California Q1 2026 Excise Tax Return</strong><br>
+                <span style="color: var(--gray-text);">Changed: Line 4 Taxable Sales from $142,500 to $143,200 (added missing order #12847)</span>
+            </div>
+            <div style="margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--gray-mid);">
+                <span style="color: var(--gray-text);">2026-05-07 16:45:33 EST</span><br>
+                <strong>Jane Smith</strong> rejected <strong>California Q1 2026 Excise Tax Return</strong> (V1)<br>
+                <span style="color: var(--gray-text);">Reason: "Line 4 doesn't match Shopify report — appears to be missing order #12847"</span>
+            </div>
+            <div>
+                <span style="color: var(--gray-text);">2026-05-07 09:00:01 EST</span><br>
+                <strong>System</strong> generated <strong>California Q1 2026 Excise Tax Return</strong> (V1)<br>
+                <span style="color: var(--gray-text);">Auto-generated from period close</span>
+            </div>
+        </div>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div class="card card-lime-border">
+                <h4>What We Log</h4>
+                <ul style="margin-top: 12px; font-size: 14px;">
+                    <li style="padding: 6px 0;">Every status change (draft → review → approved)</li>
+                    <li style="padding: 6px 0;">Every edit with before/after values</li>
+                    <li style="padding: 6px 0;">Every comment added</li>
+                    <li style="padding: 6px 0;">Every file upload/download</li>
+                    <li style="padding: 6px 0;">Every login and session</li>
+                    <li style="padding: 6px 0;">Timestamp, user, IP address</li>
+                </ul>
+            </div>
+            <div class="card card-lime-border">
+                <h4>Why It Matters</h4>
+                <ul style="margin-top: 12px; font-size: 14px;">
+                    <li style="padding: 6px 0;">Audit defense: prove you reviewed before filing</li>
+                    <li style="padding: 6px 0;">SOX compliance for public companies</li>
+                    <li style="padding: 6px 0;">Internal controls documentation</li>
+                    <li style="padding: 6px 0;">Error investigation and resolution</li>
+                    <li style="padding: 6px 0;">Regulatory examination readiness</li>
+                    <li style="padding: 6px 0;">7-year retention (IRS requirement)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Success Metrics</div>
+            <h2>How We Measure Success</h2>
+
+            <div class="card-grid card-grid-4 mt-48">
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">100%</div>
+                    <p style="font-weight: 600;">Human Review</p>
+                    <p style="font-size: 13px;">Every filing reviewed before submission</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">0</div>
+                    <p style="font-weight: 600;">Unauthorized Filings</p>
+                    <p style="font-size: 13px;">No filing without approval</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">7yr</div>
+                    <p style="font-weight: 600;">Audit Retention</p>
+                    <p style="font-size: 13px;">Full history preserved</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">100%</div>
+                    <p style="font-weight: 600;">Traceability</p>
+                    <p style="font-size: 13px;">Every action logged</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-lime section-full text-center">
+        <div style="max-width: 600px; margin: 0 auto;">
+            <h2>Ready to See More?</h2>
+            <p style="font-size: 18px; opacity: 0.8; margin-bottom: 32px;">You've seen all six modules. Now explore the timeline and budget to understand how we get from here to a working platform.</p>
+            <div class="btn-group" style="justify-content: center;">
+                <a href="../timeline.html" class="btn btn-primary">View Timeline</a>
+                <a href="../budget.html" class="btn btn-outline">View Budget</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Prepared by Ravi Parikh | May 4, 2026 | Confidential</p>
+            <div class="footer-links">
+                <a href="../index.html">Overview</a>
+                <a href="../timeline.html">Timeline</a>
+                <a href="../budget.html">Budget</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

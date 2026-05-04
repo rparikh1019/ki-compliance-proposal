@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Scope | Ki Compliance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .scope-hero {
+            background: var(--charcoal);
+            color: var(--white);
+            padding: 120px 80px 80px;
+            text-align: center;
+        }
+
+        .scope-hero h1 {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .scope-hero h1 span {
+            color: var(--lime);
+        }
+
+        .scope-hero p {
+            font-size: 20px;
+            color: rgba(255,255,255,0.7);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .scope-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 48px;
+        }
+
+        .scope-stat {
+            text-align: center;
+        }
+
+        .scope-stat-value {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--lime);
+        }
+
+        .scope-stat-label {
+            font-size: 14px;
+            color: rgba(255,255,255,0.5);
+            margin-top: 4px;
+        }
+
+        .modules-section {
+            padding: 80px;
+            background: var(--white);
+        }
+
+        .modules-section h2 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--lime);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .modules-section h3 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 48px;
+        }
+
+        .module-row {
+            display: grid;
+            grid-template-columns: 120px 1fr 1fr;
+            gap: 40px;
+            padding: 48px 0;
+            border-bottom: 1px solid #eee;
+            align-items: start;
+        }
+
+        .module-row:last-child {
+            border-bottom: none;
+        }
+
+        .module-number {
+            font-size: 64px;
+            font-weight: 800;
+            color: var(--lime);
+            opacity: 0.3;
+            line-height: 1;
+        }
+
+        .module-info h4 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .module-info .tagline {
+            font-size: 18px;
+            color: var(--gray-text);
+            margin-bottom: 16px;
+        }
+
+        .module-info p {
+            font-size: 15px;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .module-features {
+            background: #f9f9f9;
+            padding: 24px;
+            border-radius: 8px;
+        }
+
+        .module-features h5 {
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--gray-text);
+            margin-bottom: 16px;
+        }
+
+        .module-features ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .module-features li {
+            padding: 8px 0;
+            font-size: 14px;
+            color: #333;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .module-features li::before {
+            content: '✓';
+            color: var(--lime);
+            font-weight: 700;
+        }
+
+        .module-link {
+            display: inline-block;
+            margin-top: 16px;
+            color: var(--charcoal);
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .module-link:hover {
+            color: var(--lime);
+        }
+
+        .phase-section {
+            padding: 80px;
+            background: #f5f5f5;
+        }
+
+        .phase-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .phase-card {
+            background: var(--white);
+            padding: 32px;
+            border-top: 4px solid var(--lime);
+        }
+
+        .phase-card h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--gray-text);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .phase-card h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .phase-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .phase-card li {
+            padding: 6px 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .phase-card .phase-modules {
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid #eee;
+        }
+
+        .phase-card .phase-modules span {
+            display: inline-block;
+            background: var(--lime);
+            color: var(--charcoal);
+            padding: 4px 12px;
+            font-size: 12px;
+            font-weight: 600;
+            border-radius: 4px;
+            margin: 4px 4px 0 0;
+        }
+
+        @media (max-width: 900px) {
+            .scope-hero {
+                padding: 100px 24px 60px;
+            }
+
+            .scope-hero h1 {
+                font-size: 36px;
+            }
+
+            .scope-stats {
+                flex-direction: column;
+                gap: 24px;
+            }
+
+            .modules-section {
+                padding: 40px 24px;
+            }
+
+            .module-row {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .module-number {
+                font-size: 48px;
+            }
+
+            .phase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="index.html">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle active">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="modules/calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="modules/nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="modules/tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="modules/filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="modules/monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="modules/approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="timeline.html">Timeline</a>
+            <a href="budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <style>
+        .top-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--charcoal);
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 60px;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .top-nav-logo {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .top-nav-logo span {
+            color: var(--lime);
+        }
+
+        .top-nav-links {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .top-nav-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+
+        .top-nav-links a:hover {
+            color: var(--white);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .top-nav-links a.active {
+            color: var(--lime);
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-toggle {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .dropdown-toggle::after {
+            content: '';
+            border: 4px solid transparent;
+            border-top-color: currentColor;
+            margin-top: 2px;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--charcoal);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 8px 0;
+            min-width: 220px;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s;
+            margin-top: 8px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .dropdown-menu a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 20px;
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.2s;
+            border-radius: 0;
+            background: none;
+        }
+
+        .dropdown-menu a:hover {
+            background: rgba(147, 213, 10, 0.1);
+            color: var(--lime);
+        }
+
+        .dropdown-menu .module-num {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--lime);
+            opacity: 0.6;
+            width: 20px;
+        }
+
+        .dropdown-divider {
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+            margin: 8px 0;
+        }
+
+        .dropdown-header {
+            padding: 8px 20px;
+            font-size: 11px;
+            font-weight: 600;
+            color: rgba(255,255,255,0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+
+    <section class="scope-hero">
+        <h1>Platform <span>Scope</span></h1>
+        <p>Six integrated modules covering the complete compliance workflow from deadline tracking to regulatory monitoring.</p>
+
+        <div class="scope-stats">
+            <div class="scope-stat">
+                <div class="scope-stat-value">6</div>
+                <div class="scope-stat-label">Modules</div>
+            </div>
+            <div class="scope-stat">
+                <div class="scope-stat-value">50</div>
+                <div class="scope-stat-label">States Covered</div>
+            </div>
+            <div class="scope-stat">
+                <div class="scope-stat-value">100+</div>
+                <div class="scope-stat-label">Requirements</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="modules-section">
+        <h2>What We're Building</h2>
+        <h3>Module Breakdown</h3>
+
+        <!-- Module 1: Calendar -->
+        <div class="module-row">
+            <div class="module-number">01</div>
+            <div class="module-info">
+                <h4>Compliance Calendar</h4>
+                <p class="tagline">Never miss a deadline</p>
+                <p>A centralized calendar tracking all 50-state excise tax filing deadlines, license renewals, and federal obligations. Automated reminders ensure nothing slips through the cracks.</p>
+                <a href="modules/calendar.html" class="module-link">View Details &rarr;</a>
+            </div>
+            <div class="module-features">
+                <h5>Key Features</h5>
+                <ul>
+                    <li>Pre-loaded deadlines for all 50 states + DC</li>
+                    <li>Configurable alerts (30/14/7 days before)</li>
+                    <li>Email and Slack notifications</li>
+                    <li>Calendar sync (Google, Outlook)</li>
+                    <li>Completion tracking with audit trail</li>
+                    <li>Filter by state, type, or assignee</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Module 2: Nexus -->
+        <div class="module-row">
+            <div class="module-number">02</div>
+            <div class="module-info">
+                <h4>Nexus Tracker</h4>
+                <p class="tagline">Know where you're obligated</p>
+                <p>Automatic detection of tax nexus based on sales data from Shopify. Alerts when approaching thresholds so you can register before you're obligated.</p>
+                <a href="modules/nexus.html" class="module-link">View Details &rarr;</a>
+            </div>
+            <div class="module-features">
+                <h5>Key Features</h5>
+                <ul>
+                    <li>Shopify integration for automatic sales tracking</li>
+                    <li>Economic nexus threshold monitoring</li>
+                    <li>80% threshold warning alerts</li>
+                    <li>State-by-state obligation matrix</li>
+                    <li>License/permit inventory management</li>
+                    <li>Renewal tracking and document storage</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Module 3: Tax Calculator -->
+        <div class="module-row">
+            <div class="module-number">03</div>
+            <div class="module-info">
+                <h4>Tax Calculator</h4>
+                <p class="tagline">Get the math right</p>
+                <p>Accurate excise tax calculation for all product types across all states. Handles per-unit, per-weight, and ad valorem taxes with automatic rate updates.</p>
+                <a href="modules/tax.html" class="module-link">View Details &rarr;</a>
+            </div>
+            <div class="module-features">
+                <h5>Key Features</h5>
+                <ul>
+                    <li>50-state tax rate database (maintained by SME)</li>
+                    <li>Support for per-unit, per-mg, ad valorem taxes</li>
+                    <li>Product classification by state</li>
+                    <li>Batch calculation for filing periods</li>
+                    <li>Collected vs. calculated reconciliation</li>
+                    <li>Rate change alerts</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Module 4: Filing Prep -->
+        <div class="module-row">
+            <div class="module-number">04</div>
+            <div class="module-info">
+                <h4>Filing Preparation</h4>
+                <p class="tagline">Draft returns in minutes</p>
+                <p>Automated data aggregation from Shopify and other sources. Generates pre-filled draft returns ready for human review and approval.</p>
+                <a href="modules/filing.html" class="module-link">View Details &rarr;</a>
+            </div>
+            <div class="module-features">
+                <h5>Key Features</h5>
+                <ul>
+                    <li>Auto-pull sales data from Shopify</li>
+                    <li>Multi-source reconciliation</li>
+                    <li>Draft return generation with calculated amounts</li>
+                    <li>Supporting schedule attachment</li>
+                    <li>Manual override with audit trail</li>
+                    <li>7-year document retention</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Module 5: Regulatory Monitor -->
+        <div class="module-row">
+            <div class="module-number">05</div>
+            <div class="module-info">
+                <h4>Regulatory Monitor</h4>
+                <p class="tagline">AI-powered alerts</p>
+                <p>Claude AI monitors state legislatures and revenue departments for regulatory changes. Know about new laws before they hit mainstream news.</p>
+                <a href="modules/monitor.html" class="module-link">View Details &rarr;</a>
+            </div>
+            <div class="module-features">
+                <h5>Key Features</h5>
+                <ul>
+                    <li>50-state legislative monitoring</li>
+                    <li>AI-powered relevance classification</li>
+                    <li>Plain-English impact summaries</li>
+                    <li>Tiered alerts (Immediate/Watch/Monitor)</li>
+                    <li>Auto-create calendar items for new deadlines</li>
+                    <li>Weekly digest option</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Module 6: Approval Workflow -->
+        <div class="module-row">
+            <div class="module-number">06</div>
+            <div class="module-info">
+                <h4>Approval Workflow</h4>
+                <p class="tagline">Human sign-off always</p>
+                <p>Route filings through configurable approval chains. Capture digital signatures and maintain complete audit trails for compliance defense.</p>
+                <a href="modules/approval.html" class="module-link">View Details &rarr;</a>
+            </div>
+            <div class="module-features">
+                <h5>Key Features</h5>
+                <ul>
+                    <li>Configurable approval chains</li>
+                    <li>Digital signature capture with timestamp</li>
+                    <li>Comments and annotations</li>
+                    <li>External reviewer access (CPA/attorney)</li>
+                    <li>Full audit trail for every action</li>
+                    <li>Rejection workflow with required explanation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="phase-section">
+        <h2 style="font-size: 14px; font-weight: 600; color: var(--lime); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px;">Implementation</h2>
+        <h3 style="font-size: 36px; font-weight: 800;">Build Timeline</h3>
+
+        <div class="phase-grid">
+            <div class="phase-card">
+                <h4>Phase 1</h4>
+                <h3>Discovery</h3>
+                <p style="color: var(--gray-text); font-size: 14px;">Months 1-2</p>
+                <ul>
+                    <li>Hire tax expert (India)</li>
+                    <li>Set up infrastructure</li>
+                    <li>State deadline database</li>
+                </ul>
+                <div class="phase-modules">
+                    <span>Foundation</span>
+                </div>
+            </div>
+
+            <div class="phase-card">
+                <h4>Phase 2</h4>
+                <h3>MVP</h3>
+                <p style="color: var(--gray-text); font-size: 14px;">Months 3-6</p>
+                <ul>
+                    <li>Core calendar</li>
+                    <li>Shopify integration</li>
+                    <li>Nexus tracking</li>
+                </ul>
+                <div class="phase-modules">
+                    <span>Calendar</span>
+                    <span>Nexus</span>
+                </div>
+            </div>
+
+            <div class="phase-card">
+                <h4>Phase 3</h4>
+                <h3>Tax & Filing</h3>
+                <p style="color: var(--gray-text); font-size: 14px;">Months 7-10</p>
+                <ul>
+                    <li>Tax calculation engine</li>
+                    <li>Filing preparation</li>
+                    <li>Approval workflow</li>
+                </ul>
+                <div class="phase-modules">
+                    <span>Tax</span>
+                    <span>Filing</span>
+                    <span>Approval</span>
+                </div>
+            </div>
+
+            <div class="phase-card">
+                <h4>Phase 4</h4>
+                <h3>Monitor & Polish</h3>
+                <p style="color: var(--gray-text); font-size: 14px;">Months 11-12</p>
+                <ul>
+                    <li>AI regulatory monitor</li>
+                    <li>Platform hardening</li>
+                    <li>Production ready</li>
+                </ul>
+                <div class="phase-modules">
+                    <span>Monitor</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Prepared for Jasen Trautwein | May 2026</p>
+            <div class="footer-links">
+                <a href="index.html">Overview</a>
+                <a href="scope.html">Scope</a>
+                <a href="timeline.html">Timeline</a>
+                <a href="budget.html">Budget</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

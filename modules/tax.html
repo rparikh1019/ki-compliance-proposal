@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Calculator | Ki Compliance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="../index.html" class="top-nav-logo">K<span>i</span> Compliance</a>
+        <div class="top-nav-links">
+            <a href="../index.html">Overview</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle active">Scope</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-header">6 Modules</div>
+                    <a href="calendar.html">
+                        <span class="module-num">01</span>
+                        Compliance Calendar
+                    </a>
+                    <a href="nexus.html">
+                        <span class="module-num">02</span>
+                        Nexus Tracker
+                    </a>
+                    <a href="tax.html">
+                        <span class="module-num">03</span>
+                        Tax Calculator
+                    </a>
+                    <a href="filing.html">
+                        <span class="module-num">04</span>
+                        Filing Prep
+                    </a>
+                    <a href="monitor.html">
+                        <span class="module-num">05</span>
+                        Regulatory Monitor
+                    </a>
+                    <a href="approval.html">
+                        <span class="module-num">06</span>
+                        Approval Workflow
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="../scope.html" style="color: var(--lime);">
+                        View Full Scope &rarr;
+                    </a>
+                </div>
+            </div>
+            <a href="../timeline.html">Timeline</a>
+            <a href="../budget.html">Budget</a>
+        </div>
+    </nav>
+
+    <section class="hero hero-small">
+        <div class="hero-badge">Module 03</div>
+        <h1>Tax <span>Calculator</span></h1>
+        <p>Get the math right on every transaction. Powered by Avalara's proven excise tax engine — the same system used by major tobacco companies.</p>
+    </section>
+
+    <div class="module-nav">
+        <a href="calendar.html">Calendar</a>
+        <a href="nexus.html">Nexus</a>
+        <a href="tax.html" class="active">Tax</a>
+        <a href="filing.html">Filing</a>
+        <a href="monitor.html">Monitor</a>
+        <a href="approval.html">Approval</a>
+    </div>
+
+    <section>
+        <div class="section-label">The Problem</div>
+        <h2>Tobacco Tax Math is Hard</h2>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div class="card card-gray">
+                <h4>Three Tax Types</h4>
+                <p><strong>Per-unit:</strong> $0.05 per pouch. <strong>Per-weight:</strong> $0.10 per mg of nicotine. <strong>Ad valorem:</strong> 30% of wholesale price. Many states use combinations.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Product Classification Matters</h4>
+                <p>Cigarettes, cigars, smokeless tobacco, nicotine pouches, and e-vapor all have different tax rates — sometimes within the same state.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Rates Change Constantly</h4>
+                <p>23 states changed nicotine pouch taxes in 2025-2026. Your spreadsheet can't keep up. Wrong rates = audit liability.</p>
+            </div>
+            <div class="card card-gray">
+                <h4>Excise ≠ Sales Tax</h4>
+                <p>Excise tax is levied on the manufacturer/distributor. Sales tax is on the consumer. You may owe both. They have different rates and rules.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-dark section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">The Solution</div>
+            <h2>Why We Use Avalara</h2>
+            <p class="lead">We don't reinvent the tax calculation engine. Avalara Excise has 20+ years of tobacco tax expertise. We integrate their API and focus on what we do better: DTC workflow, modern UX, and AI monitoring.</p>
+
+            <div class="card-grid mt-48">
+                <div class="card" style="background: rgba(255,255,255,0.05);">
+                    <h4 style="color: var(--lime);">Proven Accuracy</h4>
+                    <p style="color: rgba(255,255,255,0.7);">Used by major tobacco companies. Audit-defensible calculations. Updated within days of rate changes.</p>
+                </div>
+                <div class="card" style="background: rgba(255,255,255,0.05);">
+                    <h4 style="color: var(--lime);">Regulatory Team</h4>
+                    <p style="color: rgba(255,255,255,0.7);">Avalara employs dedicated tobacco tax researchers who track every state's rules. We inherit that expertise.</p>
+                </div>
+                <div class="card" style="background: rgba(255,255,255,0.05);">
+                    <h4 style="color: var(--lime);">API-First</h4>
+                    <p style="color: rgba(255,255,255,0.7);">Clean REST API for real-time calculation. Integrates into our platform seamlessly. Sub-100ms response times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Features</div>
+        <h2>How It Works</h2>
+
+        <ul class="feature-list mt-48">
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Product Classification Engine</h4>
+                    <p>Map your SKUs to Avalara's tax categories: cigarettes, cigars, smokeless, nicotine pouches, e-vapor, etc. Each product gets the correct tax treatment in each state.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Real-Time Checkout Calculation</h4>
+                    <p>API endpoint for Shopify checkout. Customer enters shipping address → we calculate exact excise + sales tax → display accurate total. No more "tax calculated later" surprises.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Batch Calculation</h4>
+                    <p>Recalculate tax on historical orders for reconciliation. Useful when you discover you've been under-collecting in a state, or when rates change mid-period.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Collected vs. Owed Reconciliation</h4>
+                    <p>Compare what you collected from customers vs. what Avalara says you owe. Flag discrepancies before they become audit findings.</p>
+                </div>
+            </li>
+            <li>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="feature-content">
+                    <h4>Rate Change Alerts</h4>
+                    <p>When Avalara updates a rate, we notify you. Understand the impact on your business before the next filing period.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Tax Types</div>
+            <h2>What Gets Calculated</h2>
+
+            <div class="card-grid mt-48">
+                <div class="card card-lime-border">
+                    <h4>Per-Unit Tax</h4>
+                    <p>Fixed amount per item. Example: Texas charges $0.01 per nicotine pouch.</p>
+                    <div class="code-block" style="margin-top: 16px; padding: 16px;">
+                        <span class="comment">// Example calculation</span><br>
+                        100 pouches × $0.01 = <span class="keyword">$1.00 excise tax</span>
+                    </div>
+                </div>
+                <div class="card card-lime-border">
+                    <h4>Per-Weight Tax</h4>
+                    <p>Based on nicotine content. Example: New York charges $0.05 per mg of nicotine.</p>
+                    <div class="code-block" style="margin-top: 16px; padding: 16px;">
+                        <span class="comment">// Example calculation</span><br>
+                        100 pouches × 6mg × $0.05 = <span class="keyword">$30.00 excise tax</span>
+                    </div>
+                </div>
+                <div class="card card-lime-border">
+                    <h4>Ad Valorem Tax</h4>
+                    <p>Percentage of wholesale price. Example: California charges 61.74% of wholesale.</p>
+                    <div class="code-block" style="margin-top: 16px; padding: 16px;">
+                        <span class="comment">// Example calculation</span><br>
+                        $50 wholesale × 61.74% = <span class="keyword">$30.87 excise tax</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-48" style="background: var(--charcoal); color: var(--white); padding: 32px;">
+                <h4 style="color: var(--lime);">Why This is Hard</h4>
+                <p style="margin-top: 16px; color: rgba(255,255,255,0.8);">
+                    Some states combine methods. California uses ad valorem for most tobacco but has separate rates for cigarettes.
+                    New York's per-mg rate only applies to products over a certain nicotine concentration.
+                    Louisiana has different rates for products sold to consumers vs. to retailers.
+                </p>
+                <p style="margin-top: 16px; color: rgba(255,255,255,0.8);">
+                    <strong style="color: var(--lime);">This is why we use Avalara.</strong> Their team tracks these nuances full-time. We don't pretend to compete with 20 years of tobacco tax expertise.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-label">Technical Details</div>
+        <h2>API Integration</h2>
+
+        <div class="card-grid card-grid-2 mt-48">
+            <div>
+                <h3>Request Flow</h3>
+                <div class="code-block" style="margin-top: 16px;">
+<span class="comment">// Shopify checkout triggers tax calculation</span>
+
+POST /api/tax/calculate
+{
+  <span class="string">"shipping_state"</span>: <span class="string">"CA"</span>,
+  <span class="string">"shipping_zip"</span>: <span class="string">"90210"</span>,
+  <span class="string">"items"</span>: [
+    {
+      <span class="string">"sku"</span>: <span class="string">"MINT-6MG-20CT"</span>,
+      <span class="string">"quantity"</span>: 2,
+      <span class="string">"unit_price"</span>: 5.99
+    }
+  ]
+}
+                </div>
+            </div>
+            <div>
+                <h3>Response</h3>
+                <div class="code-block" style="margin-top: 16px;">
+<span class="comment">// Returns detailed tax breakdown</span>
+
+{
+  <span class="string">"subtotal"</span>: 11.98,
+  <span class="string">"excise_tax"</span>: 7.39,
+  <span class="string">"sales_tax"</span>: 1.10,
+  <span class="string">"total_tax"</span>: <span class="keyword">8.49</span>,
+  <span class="string">"total"</span>: 20.47,
+  <span class="string">"breakdown"</span>: {
+    <span class="string">"CA_excise"</span>: 7.39,
+    <span class="string">"CA_sales"</span>: 0.90,
+    <span class="string">"LA_county_sales"</span>: 0.20
+  }
+}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-gray section-full">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-label">Success Metrics</div>
+            <h2>How We Measure Success</h2>
+
+            <div class="card-grid card-grid-4 mt-48">
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">99.5%</div>
+                    <p style="font-weight: 600;">Accuracy</p>
+                    <p style="font-size: 13px;">Calculated vs. actual assessment</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);"><100ms</div>
+                    <p style="font-weight: 600;">API Response</p>
+                    <p style="font-size: 13px;">Real-time checkout ready</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">48hr</div>
+                    <p style="font-weight: 600;">Rate Updates</p>
+                    <p style="font-size: 13px;">After official publication</p>
+                </div>
+                <div class="card text-center">
+                    <div style="font-size: 48px; font-weight: 800; color: var(--lime);">0</div>
+                    <p style="font-weight: 600;">Audit Adjustments</p>
+                    <p style="font-size: 13px;">From calculation errors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="text-center">
+        <h2>Next: Filing Prep</h2>
+        <p class="lead" style="margin: 0 auto 32px;">Draft returns in minutes, not hours. Auto-pull data from all your sources.</p>
+        <a href="filing.html" class="btn btn-primary">View Filing Prep →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Prepared by Ravi Parikh | May 4, 2026 | Confidential</p>
+            <div class="footer-links">
+                <a href="../index.html">Overview</a>
+                <a href="../timeline.html">Timeline</a>
+                <a href="../budget.html">Budget</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
